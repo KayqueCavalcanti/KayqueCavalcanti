@@ -16,15 +16,28 @@
 
 ### 🇧🇷 Sobre mim
 
-Estudante de Engenharia de Software (3º semestre) e Técnico de TI, focado em **desenvolvimento backend e construção de APIs**. Gosto de resolver problemas reais: arquitetura limpa, filas de mensageria, integrações de pagamento e sistemas que resistem a falha.
+Estudante de Engenharia de Software e Técnico de TI, construindo minha carreira em **desenvolvimento backend e design de APIs**. Aprendo melhor construindo: cada projeto meu nasce de um problema real e me força a entender arquitetura de verdade, não só sintaxe.
 
-Fundador da **WP Group**, onde desenvolvo soluções de software para necessidades concretas de negócio.
+Meu interesse está em como sistemas se comportam sob pressão — **filas de mensageria, tolerância a falhas, integrações confiáveis e código organizado o suficiente para crescer sem quebrar.** Trabalho principalmente com **Python** e **TypeScript**, e estou sempre estudando algo em paralelo aos projetos: estruturas de dados, SQL e boas práticas de engenharia.
+
+Estou ativamente me preparando para minha primeira oportunidade profissional na área de **backend / APIs**.
 
 ### 🇺🇸 About me
 
-Software Engineering student (3rd semester) and IT Technician, focused on **backend development and API design**. I enjoy solving real problems: clean architecture, message queues, payment integrations, and fault-tolerant systems.
+Software Engineering student and IT Technician, building my career in **backend development and API design**. I learn best by building: each of my projects starts from a real problem and pushes me to understand actual architecture, not just syntax.
 
-Founder of **WP Group**, where I build software solutions for concrete business needs.
+My interest lies in how systems behave under pressure — **message queues, fault tolerance, reliable integrations, and code organized well enough to grow without breaking.** I work mainly with **Python** and **TypeScript**, and I'm always studying alongside my projects: data structures, SQL, and engineering best practices.
+
+I'm actively preparing for my first professional opportunity in **backend / API development.**
+
+---
+
+### 🎯 Foco atual · Currently
+
+- 🔭 Construindo projetos backend com foco em arquitetura limpa e confiabilidade
+- 🌱 Aprofundando em **estruturas de dados, algoritmos e SQL**
+- 🎓 Cursando Engenharia de Software
+- 💬 Aberto a oportunidades de estágio/júnior em **backend & APIs**
 
 ---
 
@@ -65,10 +78,19 @@ Founder of **WP Group**, where I build software solutions for concrete business 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KayqueCavalcanti&show_icons=true&hide_border=true&count_private=true&theme=default" alt="GitHub Stats" height="165">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KayqueCavalcanti&hide_border=true&theme=default" alt="GitHub Streak" height="165">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KayqueCavalcanti&show_icons=true&hide_border=true&count_private=true&theme=tokyonight">
+    <img src="https://github-readme-stats.vercel.app/api?username=KayqueCavalcanti&show_icons=true&hide_border=true&count_private=true&theme=default" alt="GitHub Stats" height="165">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=KayqueCavalcanti&hide_border=true&theme=tokyonight">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=KayqueCavalcanti&hide_border=true&theme=default" alt="GitHub Streak" height="165">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KayqueCavalcanti&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Top Languages">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KayqueCavalcanti&layout=compact&hide_border=true&langs_count=8&theme=tokyonight">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KayqueCavalcanti&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Top Languages">
+  </picture>
 </p>
