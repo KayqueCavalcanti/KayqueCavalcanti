@@ -79,8 +79,8 @@ I'm actively preparing for my first professional opportunity in **backend / API 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KayqueCavalcanti&show_icons=true&hide_border=true&count_private=true&theme=tokyonight">
-    <img src="https://github-readme-stats.vercel.app/api?username=KayqueCavalcanti&show_icons=true&hide_border=true&count_private=true&theme=default" alt="GitHub Stats" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-amber-eight-q6vmuqyfxk.vercel.app/api?username=KayqueCavalcanti&show_icons=true&hide_border=true&count_private=true&theme=tokyonight">
+    <img src="https://github-readme-stats-amber-eight-q6vmuqyfxk.vercel.app/api?username=KayqueCavalcanti&show_icons=true&hide_border=true&count_private=true&theme=default" alt="GitHub Stats" height="165">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=KayqueCavalcanti&hide_border=true&theme=tokyonight">
@@ -90,7 +90,7 @@ I'm actively preparing for my first professional opportunity in **backend / API 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KayqueCavalcanti&layout=compact&hide_border=true&langs_count=8&theme=tokyonight">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KayqueCavalcanti&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Top Languages">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-amber-eight-q6vmuqyfxk.vercel.app/api/top-langs/?username=KayqueCavalcanti&layout=compact&hide_border=true&langs_count=8&theme=tokyonight">
+    <img src="https://github-readme-stats-amber-eight-q6vmuqyfxk.vercel.app/api/top-langs/?username=KayqueCavalcanti&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Top Languages">
   </picture>
 </p>
